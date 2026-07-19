@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "meridian-deep-research"
+version = "0.1.0"
+description = "Observable multi-agent deep research system for the Meridian Robotics take-home assignment."
+requires-python = ">=3.10"
+dependencies = [
+  "numpy",
+  "pdfplumber",
+]
+
+[project.scripts]
+meridian-research = "meridian_research.cli:main"
+
+[tool.setuptools]
+packages = ["meridian_research", "meridian_research.tools"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

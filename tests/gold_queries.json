@@ -1,0 +1,26 @@
+[
+  {
+    "id": "product_compute",
+    "question": "What is the difference in battery life between the Meridian M-100 and M-300, and how much more does the M-300 cost?",
+    "expected_substrings": ["2.5 hours", "$12,400", "01_Meridian_Product_Catalog.pdf, p. 1"],
+    "expected_tools": ["knowledge_base_search", "compute"]
+  },
+  {
+    "id": "financial_growth",
+    "question": "What was Meridian's revenue growth from Q1 to Q4 FY2025, in percent?",
+    "expected_substrings": ["65.08%", "02_Meridian_FY2025_Financials.pdf, p. 1"],
+    "expected_tools": ["knowledge_base_search", "compute"]
+  },
+  {
+    "id": "kb_plus_web",
+    "question": "Meridian's full-year FY2025 revenue was in USD. What is that amount in EUR at today's exchange rate?",
+    "expected_substrings": ["USD 43.42 million", "EUR", "02_Meridian_FY2025_Financials.pdf, p. 1"],
+    "expected_tools": ["knowledge_base_search", "web_search", "compute"]
+  },
+  {
+    "id": "structured_sql",
+    "question": "What was the total sales volume for the 'Meridian M-200' in the EMEA region during Q2?",
+    "expected_substrings": ["48 units", "05_Meridian_Sales_Data.sqlite"],
+    "expected_tools": ["sql_query"]
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "source": "01_Meridian_Product_Catalog.pdf",
+    "document_kind": "product_catalog",
+    "page_count": 7
+  },
+  {
+    "source": "02_Meridian_FY2025_Financials.pdf",
+    "document_kind": "financials",
+    "page_count": 4
+  },
+  {
+    "source": "03_Meridian_Employee_Handbook.pdf",
+    "document_kind": "employee_handbook",
+    "page_count": 4
+  },
+  {
+    "source": "04_Meridian_Support_Warranty.pdf",
+    "document_kind": "support_warranty",
+    "page_count": 3
+  }
+]

@@ -1,0 +1,638 @@
+[
+  {
+    "chunk_id": "01_Meridian_Product_Catalog:p1:text1",
+    "source": "01_Meridian_Product_Catalog.pdf",
+    "source_type": "pdf",
+    "page": 1,
+    "text": "Meridian Robotics\nProduct Catalog & Technical Specifications — 2025 Edition (Rev C)\nMeridian Robotics designs autonomous mobile robots (AMRs) for warehouse fulfilment, inventory scanning, and last-mile\nindoor delivery. This edition supersedes the 2024 catalog. Where a 2024 value differs, the 2024 figure is retained in\nAppendix A and is not valid for new orders. Unless a region is named, prices are North America list values before fleet\ndiscount.\n1. Product Line Summary\nPayload Top speed\nSKU Model Category NA list (USD) Status\n(kg) (m/s)\nM-100 Meridian M-100 Compact AMR 35 1.5 $12,500 Available\nM-100R Meridian M-100R Compact AMR (Rev B) 35 1.5 $13,400 Available\nM-200 Meridian M-200 Mid-range AMR 70 1.8 $18,600 Available\nM-300 Meridian M-300 Standard AMR 120 2.0 $24,900 Available\nStandard AMR (ext.\nM-300XL Meridian M-300XL 120 2.0 $28,700 Available\nbattery)\nM-500 Meridian M-500 Heavy AMR 500 1.8 $58,000 Available\nS-1 Scout S-1 Inventory Scanner 5 1.2 $8,200 Available\nS-1L Scout S-1 Lite Inventory Scanner 3 1.2 $5,900 Available\nC-2 Courier C-2 Indoor Delivery 18 1.6 $15,750 Pre-order\n† The M-100R is a running revision of the M-100 and shares its chassis and footprint; it is not a separate product line. Units shipped after\n2025-06-01 are M-100R unless the order specifies legacy M-100 stock. ‡ The M-300XL is an extended-battery variant of the M-300 and is\notherwise mechanically identical.\n2. Full Specification Matrix (2025 models)\nAll values are for a nominal 20 C ambient with a full charge and no payload unless stated.\nPayload Top speed Battery Battery life Recharge Turning Op. temp Unladen\nSKU\n(kg) (m/s) (Wh) (h) 0-100% (min) radius (m) (C) weight (kg)\nM-100 35 1.5 480 6.5 45 0.55 0 to 40 42\nM-100R† 35 1.5 520 7.2 40 0.55 -5 to 40 44\nM-200 70 1.8 760 7.8 55 0.68 -5 to 45 61\nM-300 120 2.0 1,050 9.0 70 0.8 -5 to 45 88\nM-300XL‡ 120 2.0 1,400 12.0 95 0.8 -5 to 45 94\nM-500 500 1.8 2,400 8.0 110 1.4 -10 to 45 310\nS-1 5 1.2 210 11.0 40 0.4 5 to 35 19\nS-1L 3 1.2 150 8.5 30 0.35 5 to 35 14\nC-2 18 1.6 640 7.5 55 0.6 0 to 40 37\nBattery life is measured on the standard duty cycle (60% transit, 40% idle). Continuous full-payload transit reduces the figures above by\napproximately 18-24%.\nMeridian Robotics — Internal / Confidential (FICTIONAL SAMPLE DATA) Page 1",
+    "citation": "01_Meridian_Product_Catalog.pdf, p. 1",
+    "content_type": "text",
+    "document_kind": "product_catalog",
+    "section": "1. Product Line Summary",
+    "metadata": {
+      "has_tables_on_page": true
+    }
+  },
+  {
+    "chunk_id": "01_Meridian_Product_Catalog:p1:table1",
+    "source": "01_Meridian_Product_Catalog.pdf",
+    "source_type": "pdf",
+    "page": 1,
+    "text": "1. Product Line Summary\nTable 1 on page 1\n| SKU | Model | Category | Payload (kg) | Top speed (m/s) | NA list (USD) | Status |\n| --- | --- | --- | --- | --- | --- | --- |\n| M-100 | Meridian M-100 | Compact AMR | 35 | 1.5 | $12,500 | Available |\n| M-100R | Meridian M-100R | Compact AMR (Rev B) | 35 | 1.5 | $13,400 | Available |\n| M-200 | Meridian M-200 | Mid-range AMR | 70 | 1.8 | $18,600 | Available |\n| M-300 | Meridian M-300 | Standard AMR | 120 | 2.0 | $24,900 | Available |\n| M-300XL | Meridian M-300XL | Standard AMR (ext. battery) | 120 | 2.0 | $28,700 | Available |\n| M-500 | Meridian M-500 | Heavy AMR | 500 | 1.8 | $58,000 | Available |\n| S-1 | Scout S-1 | Inventory Scanner | 5 | 1.2 | $8,200 | Available |\n| S-1L | Scout S-1 Lite | Inventory Scanner | 3 | 1.2 | $5,900 | Available |\n| C-2 | Courier C-2 | Indoor Delivery | 18 | 1.6 | $15,750 | Pre-order |",
+    "citation": "01_Meridian_Product_Catalog.pdf, p. 1",
+    "content_type": "table",
+    "document_kind": "product_catalog",
+    "section": "1. Product Line Summary",
+    "metadata": {
+      "table_index": 1,
+      "table_header": "SKU Model Category Payload\n(kg) Top speed\n(m/s) NA list (USD) Status",
+      "row_count": 9
+    }
+  },
+  {
+    "chunk_id": "01_Meridian_Product_Catalog:p1:table2",
+    "source": "01_Meridian_Product_Catalog.pdf",
+    "source_type": "pdf",
+    "page": 1,
+    "text": "1. Product Line Summary\nTable 2 on page 1\n| SKU | Payload (kg) | Top speed (m/s) | Battery (Wh) | Battery life (h) | Recharge 0-100% (min) | Turning radius (m) | Op. temp (C) | Unladen weight (kg) |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| M-100 | 35 | 1.5 | 480 | 6.5 | 45 | 0.55 | 0 to 40 | 42 |\n| M-100R† | 35 | 1.5 | 520 | 7.2 | 40 | 0.55 | -5 to 40 | 44 |\n| M-200 | 70 | 1.8 | 760 | 7.8 | 55 | 0.68 | -5 to 45 | 61 |\n| M-300 | 120 | 2.0 | 1,050 | 9.0 | 70 | 0.8 | -5 to 45 | 88 |\n| M-300XL‡ | 120 | 2.0 | 1,400 | 12.0 | 95 | 0.8 | -5 to 45 | 94 |\n| M-500 | 500 | 1.8 | 2,400 | 8.0 | 110 | 1.4 | -10 to 45 | 310 |\n| S-1 | 5 | 1.2 | 210 | 11.0 | 40 | 0.4 | 5 to 35 | 19 |\n| S-1L | 3 | 1.2 | 150 | 8.5 | 30 | 0.35 | 5 to 35 | 14 |\n| C-2 | 18 | 1.6 | 640 | 7.5 | 55 | 0.6 | 0 to 40 | 37 |",
+    "citation": "01_Meridian_Product_Catalog.pdf, p. 1",
+    "content_type": "table",
+    "document_kind": "product_catalog",
+    "section": "1. Product Line Summary",
+    "metadata": {
+      "table_index": 2,
+      "table_header": "SKU Payload\n(kg) Top speed\n(m/s) Battery\n(Wh) Battery life\n(h) Recharge\n0-100% (min) Turning\nradius (m) Op. temp\n(C) Unladen\nweight (kg)",
+      "row_count": 9
+    }
+  },
+  {
+    "chunk_id": "01_Meridian_Product_Catalog:p2:text1",
+    "source": "01_Meridian_Product_Catalog.pdf",
+    "source_type": "pdf",
+    "page": 2,
+    "text": "3. Regional List Prices\nList price varies by region to reflect duty, certification, and logistics. Quotes must use the price for the ship-to region, not\nthe billing region.\nSKU North America (USD) EMEA (USD) APAC (USD) Rest of World (USD)\nM-100 $12,500 $13,500 $11,750 $14,000\nM-100R $13,400 $14,450 $12,600 $15,000\nM-200 $18,600 $20,100 $17,500 $20,850\nM-300 $24,900 $26,900 $23,400 $27,900\nM-300XL $28,700 $31,000 $27,000 $32,150\nM-500 $58,000 $62,650 $54,500 $64,950\nS-1 $8,200 $8,850 $7,700 $9,200\nS-1L $5,900 $6,350 $5,550 $6,600\nC-2 $15,750 $17,000 $14,800 $17,650\nFleet discount applies at 10+ units on a single purchase order: 6% at 10-24 units, 9% at 25-49 units, 12% at 50+ units. Discount is applied to the\nregional list price. See the Support & Warranty Guide for the extended-warranty basis.\nMeridian Robotics — Internal / Confidential (FICTIONAL SAMPLE DATA) Page 2",
+    "citation": "01_Meridian_Product_Catalog.pdf, p. 2",
+    "content_type": "text",
+    "document_kind": "product_catalog",
+    "section": "3. Regional List Prices",
+    "metadata": {
+      "has_tables_on_page": true
+    }
+  },
+  {
+    "chunk_id": "01_Meridian_Product_Catalog:p2:table1",
+    "source": "01_Meridian_Product_Catalog.pdf",
+    "source_type": "pdf",
+    "page": 2,
+    "text": "3. Regional List Prices\nTable 1 on page 2\n| SKU | North America (USD) | EMEA (USD) | APAC (USD) | Rest of World (USD) |\n| --- | --- | --- | --- | --- |\n| M-100 | $12,500 | $13,500 | $11,750 | $14,000 |\n| M-100R | $13,400 | $14,450 | $12,600 | $15,000 |\n| M-200 | $18,600 | $20,100 | $17,500 | $20,850 |\n| M-300 | $24,900 | $26,900 | $23,400 | $27,900 |\n| M-300XL | $28,700 | $31,000 | $27,000 | $32,150 |\n| M-500 | $58,000 | $62,650 | $54,500 | $64,950 |\n| S-1 | $8,200 | $8,850 | $7,700 | $9,200 |\n| S-1L | $5,900 | $6,350 | $5,550 | $6,600 |\n| C-2 | $15,750 | $17,000 | $14,800 | $17,650 |",
+    "citation": "01_Meridian_Product_Catalog.pdf, p. 2",
+    "content_type": "table",
+    "document_kind": "product_catalog",
+    "section": "3. Regional List Prices",
+    "metadata": {
+      "table_index": 1,
+      "table_header": "SKU North America (USD) EMEA (USD) APAC (USD) Rest of World (USD)",
+      "row_count": 9
+    }
+  },
+  {
+    "chunk_id": "01_Meridian_Product_Catalog:p3:text1",
+    "source": "01_Meridian_Product_Catalog.pdf",
+    "source_type": "pdf",
+    "page": 3,
+    "text": "4. M-100 vs M-100R (Compact AMR)\nThe M-100R replaced the M-100 on the production line in June 2025. The two are often quoted interchangeably; they are\nnot. Use the M-100R figures for any unit shipped after 2025-06-01.\nSpecification M-100 M-100R Delta\nMaximum payload (kg) 35 35 +0\nTop speed (m/s) 1.5 1.5 +0.0\nBattery capacity (Wh) 480 520 +40\nBattery life, continuous (h) 6.5 7.2 +0.7\nRecharge 0-100% (min) 45 40 -5\nNA list price (USD) $12,500 $13,400 $+900\nMeridian Robotics — Internal / Confidential (FICTIONAL SAMPLE DATA) Page 3",
+    "citation": "01_Meridian_Product_Catalog.pdf, p. 3",
+    "content_type": "text",
+    "document_kind": "product_catalog",
+    "section": "4. M-100 vs M-100R (Compact AMR)",
+    "metadata": {
+      "has_tables_on_page": true
+    }
+  },
+  {
+    "chunk_id": "01_Meridian_Product_Catalog:p3:table1",
+    "source": "01_Meridian_Product_Catalog.pdf",
+    "source_type": "pdf",
+    "page": 3,
+    "text": "4. M-100 vs M-100R (Compact AMR)\nTable 1 on page 3\n| Specification | M-100 | M-100R | Delta |\n| --- | --- | --- | --- |\n| Maximum payload (kg) | 35 | 35 | +0 |\n| Top speed (m/s) | 1.5 | 1.5 | +0.0 |\n| Battery capacity (Wh) | 480 | 520 | +40 |\n| Battery life, continuous (h) | 6.5 | 7.2 | +0.7 |\n| Recharge 0-100% (min) | 45 | 40 | -5 |\n| NA list price (USD) | $12,500 | $13,400 | $+900 |",
+    "citation": "01_Meridian_Product_Catalog.pdf, p. 3",
+    "content_type": "table",
+    "document_kind": "product_catalog",
+    "section": "4. M-100 vs M-100R (Compact AMR)",
+    "metadata": {
+      "table_index": 1,
+      "table_header": "Specification M-100 M-100R Delta",
+      "row_count": 6
+    }
+  },
+  {
+    "chunk_id": "01_Meridian_Product_Catalog:p4:text1",
+    "source": "01_Meridian_Product_Catalog.pdf",
+    "source_type": "pdf",
+    "page": 4,
+    "text": "5. M-300 vs M-300XL (Standard AMR)\nThe M-300XL carries a larger battery in the same chassis. Payload, speed, and footprint are identical; battery, recharge\ntime, and price are not.\nSpecification M-300 M-300XL Delta\nMaximum payload (kg) 120 120 +0\nTop speed (m/s) 2.0 2.0 +0.0\nBattery capacity (Wh) 1,050 1,400 +350\nBattery life, continuous (h) 9.0 12.0 +3.0\nRecharge 0-100% (min) 70 95 +25\nNA list price (USD) $24,900 $28,700 $+3,800\nMeridian Robotics — Internal / Confidential (FICTIONAL SAMPLE DATA) Page 4",
+    "citation": "01_Meridian_Product_Catalog.pdf, p. 4",
+    "content_type": "text",
+    "document_kind": "product_catalog",
+    "section": "5. M-300 vs M-300XL (Standard AMR)",
+    "metadata": {
+      "has_tables_on_page": true
+    }
+  },
+  {
+    "chunk_id": "01_Meridian_Product_Catalog:p4:table1",
+    "source": "01_Meridian_Product_Catalog.pdf",
+    "source_type": "pdf",
+    "page": 4,
+    "text": "5. M-300 vs M-300XL (Standard AMR)\nTable 1 on page 4\n| Specification | M-300 | M-300XL | Delta |\n| --- | --- | --- | --- |\n| Maximum payload (kg) | 120 | 120 | +0 |\n| Top speed (m/s) | 2.0 | 2.0 | +0.0 |\n| Battery capacity (Wh) | 1,050 | 1,400 | +350 |\n| Battery life, continuous (h) | 9.0 | 12.0 | +3.0 |\n| Recharge 0-100% (min) | 70 | 95 | +25 |\n| NA list price (USD) | $24,900 | $28,700 | $+3,800 |",
+    "citation": "01_Meridian_Product_Catalog.pdf, p. 4",
+    "content_type": "table",
+    "document_kind": "product_catalog",
+    "section": "5. M-300 vs M-300XL (Standard AMR)",
+    "metadata": {
+      "table_index": 1,
+      "table_header": "Specification M-300 M-300XL Delta",
+      "row_count": 6
+    }
+  },
+  {
+    "chunk_id": "01_Meridian_Product_Catalog:p5:text1",
+    "source": "01_Meridian_Product_Catalog.pdf",
+    "source_type": "pdf",
+    "page": 5,
+    "text": "Appendix A — Superseded 2024 Specifications (NOT VALID FOR NEW ORDERS)\nThese figures are retained for servicing units shipped before 2025-01-01 only. They are superseded by the 2025\nvalues in section 2. Do not quote these to customers and do not use them for new orders.\nRecharge 0-100%\nSKU (2024) Payload (kg) Battery (Wh) Battery life (h) 2024 NA list (USD)\n(min)\nM-100 (2024) 35 440 5.8 50 $11,900\nM-300 (2024) 115 980 8.2 75 $23,500\nM-500 (2024) 500 2,200 7.4 120 $55,000\nS-1 (2024) 5 190 9.5 45 $7,800\nThe M-200 and C-2 did not exist in the 2024 line. The 2024 catalog listed no regional price variation; a single worldwide list price applied.\nMeridian Robotics — Internal / Confidential (FICTIONAL SAMPLE DATA) Page 5",
+    "citation": "01_Meridian_Product_Catalog.pdf, p. 5",
+    "content_type": "text",
+    "document_kind": "product_catalog",
+    "section": "Appendix A — Superseded 2024 Specifications (NOT VALID FOR NEW ORDERS) These",
+    "metadata": {
+      "has_tables_on_page": true
+    }
+  },
+  {
+    "chunk_id": "01_Meridian_Product_Catalog:p5:table1",
+    "source": "01_Meridian_Product_Catalog.pdf",
+    "source_type": "pdf",
+    "page": 5,
+    "text": "Appendix A — Superseded 2024 Specifications (NOT VALID FOR NEW ORDERS) These\nTable 1 on page 5\n| SKU (2024) | Payload (kg) | Battery (Wh) | Battery life (h) | Recharge 0-100% (min) | 2024 NA list (USD) |\n| --- | --- | --- | --- | --- | --- |\n| M-100 (2024) | 35 | 440 | 5.8 | 50 | $11,900 |\n| M-300 (2024) | 115 | 980 | 8.2 | 75 | $23,500 |\n| M-500 (2024) | 500 | 2,200 | 7.4 | 120 | $55,000 |\n| S-1 (2024) | 5 | 190 | 9.5 | 45 | $7,800 |",
+    "citation": "01_Meridian_Product_Catalog.pdf, p. 5",
+    "content_type": "table",
+    "document_kind": "product_catalog",
+    "section": "Appendix A — Superseded 2024 Specifications (NOT VALID FOR NEW ORDERS) These",
+    "metadata": {
+      "table_index": 1,
+      "table_header": "SKU (2024) Payload (kg) Battery (Wh) Battery life (h) Recharge 0-100%\n(min) 2024 NA list (USD)",
+      "row_count": 4
+    }
+  },
+  {
+    "chunk_id": "01_Meridian_Product_Catalog:p6:text1",
+    "source": "01_Meridian_Product_Catalog.pdf",
+    "source_type": "pdf",
+    "page": 6,
+    "text": "Appendix B — Spare Parts & Accessories Price List\nContinued over the following pages. Part numbers differ only in their model suffix — confirm the suffix against the unit's\nSKU before ordering. Prices are North America list; apply the regional multiplier from section 3.\nLead time\nPart number Description Fits SKU NA price (USD) Field replaceable?\n(days)\nMR-BAT-M100 Battery pack, 480 Wh M-100 $340 10 Yes\nMR-BAT-M100R Battery pack, 520 Wh M-100R $385 10 Yes\nMR-BAT-M200 Battery pack, 760 Wh M-200 $520 10 Yes\nMR-BAT-M300 Battery pack, 1050 Wh M-300 $690 10 Yes\nMR-BAT-M300XL Battery pack, 1400 Wh M-300XL $880 10 Yes\nMR-BAT-M500 Battery pack, 2400 Wh M-500 $1,450 10 Yes\nMR-BAT-S1 Battery pack, 210 Wh S-1 $180 10 Yes\nMR-BAT-S1L Battery pack, 150 Wh S-1L $130 10 Yes\nMR-BAT-C2 Battery pack, 640 Wh C-2 $430 10 Yes\nMR-LDR-M100 LiDAR sensor module M-100 $720 14 Yes\nMR-LDR-M100R LiDAR sensor module M-100R $720 14 Yes\nMR-LDR-M200 LiDAR sensor module M-200 $810 14 Yes\nMR-LDR-M300 LiDAR sensor module M-300 $950 14 Yes\nMR-LDR-M300XL LiDAR sensor module M-300XL $950 14 Yes\nMR-LDR-M500 LiDAR sensor module M-500 $1,180 14 Yes\nMR-LDR-S1 LiDAR sensor module S-1 $640 14 Yes\nMR-LDR-S1L LiDAR sensor module S-1L $590 14 Yes\nMR-LDR-C2 LiDAR sensor module C-2 $700 14 Yes\nMR-DRV-M100 Drive wheel assembly (pair) M-100 $260 7 Yes\nMR-DRV-M100R Drive wheel assembly (pair) M-100R $275 7 Yes\nMR-DRV-M200 Drive wheel assembly (pair) M-200 $340 7 Yes\nMR-DRV-M300 Drive wheel assembly (pair) M-300 $420 7 Yes\nMR-DRV-M300XL Drive wheel assembly (pair) M-300XL $420 7 Yes\nMR-DRV-M500 Drive wheel assembly (pair) M-500 $890 7 Yes\nMR-DRV-S1 Drive wheel assembly (pair) S-1 $150 7 Yes\nMR-DRV-S1L Drive wheel assembly (pair) S-1L $120 7 Yes\nMR-DRV-C2 Drive wheel assembly (pair) C-2 $240 7 Yes\nMR-CAM-M200 Depth camera module M-200 $310 12 Yes\nMR-CAM-M300 Depth camera module M-300 $310 12 Yes\nMR-CAM-M300XL Depth camera module M-300XL $310 12 Yes\nMR-CAM-M500 Depth camera module M-500 $355 12 Yes\nMR-CAM-C2 Depth camera module C-2 $290 12 Yes\nMR-CHG-M100 Dock charger, 480 W M-100 $410 21 No\nMR-CHG-M100R Dock charger, 520 W M-100R $410 21 No\nMR-CHG-M200 Dock charger, 760 W M-200 $495 21 No\nMR-CHG-M300 Dock charger, 1050 W M-300 $620 21 No\nMR-CHG-M300XL Dock charger, 1400 W M-300XL $760 21 No\nMR-CHG-M500 Dock charger, 2400 W M-500 $1,240 21 No\nMR-CHG-S1 Dock charger, 210 W S-1 $300 21 No\nMR-CHG-S1L Dock charger, 150 W S-1L $240 21 No\nMeridian Robotics — Internal / Confidential (FICTIONAL SAMPLE DATA) Page 6",
+    "citation": "01_Meridian_Product_Catalog.pdf, p. 6",
+    "content_type": "text",
+    "document_kind": "product_catalog",
+    "section": "Appendix B — Spare Parts & Accessories Price List Continued over the",
+    "metadata": {
+      "has_tables_on_page": true
+    }
+  },
+  {
+    "chunk_id": "01_Meridian_Product_Catalog:p6:table1",
+    "source": "01_Meridian_Product_Catalog.pdf",
+    "source_type": "pdf",
+    "page": 6,
+    "text": "Appendix B — Spare Parts & Accessories Price List Continued over the\nTable 1 on page 6\n| Part number | Description | Fits SKU | NA price (USD) | Lead time (days) | Field replaceable? |\n| --- | --- | --- | --- | --- | --- |\n| MR-BAT-M100 | Battery pack, 480 Wh | M-100 | $340 | 10 | Yes |\n| MR-BAT-M100R | Battery pack, 520 Wh | M-100R | $385 | 10 | Yes |\n| MR-BAT-M200 | Battery pack, 760 Wh | M-200 | $520 | 10 | Yes |\n| MR-BAT-M300 | Battery pack, 1050 Wh | M-300 | $690 | 10 | Yes |\n| MR-BAT-M300XL | Battery pack, 1400 Wh | M-300XL | $880 | 10 | Yes |\n| MR-BAT-M500 | Battery pack, 2400 Wh | M-500 | $1,450 | 10 | Yes |\n| MR-BAT-S1 | Battery pack, 210 Wh | S-1 | $180 | 10 | Yes |\n| MR-BAT-S1L | Battery pack, 150 Wh | S-1L | $130 | 10 | Yes |\n| MR-BAT-C2 | Battery pack, 640 Wh | C-2 | $430 | 10 | Yes |\n| MR-LDR-M100 | LiDAR sensor module | M-100 | $720 | 14 | Yes |\n| MR-LDR-M100R | LiDAR sensor module | M-100R | $720 | 14 | Yes |\n| MR-LDR-M200 | LiDAR sensor module | M-200 | $810 | 14 | Yes |\n| MR-LDR-M300 | LiDAR sensor module | M-300 | $950 | 14 | Yes |\n| MR-LDR-M300XL | LiDAR sensor module | M-300XL | $950 | 14 | Yes |\n| MR-LDR-M500 | LiDAR sensor module | M-500 | $1,180 | 14 | Yes |\n| MR-LDR-S1 | LiDAR sensor module | S-1 | $640 | 14 | Yes |\n| MR-LDR-S1L | LiDAR sensor module | S-1L | $590 | 14 | Yes |\n| MR-LDR-C2 | LiDAR sensor module | C-2 | $700 | 14 | Yes |\n| MR-DRV-M100 | Drive wheel assembly (pair) | M-100 | $260 | 7 | Yes |\n| MR-DRV-M100R | Drive wheel assembly (pair) | M-100R | $275 | 7 | Yes |\n| MR-DRV-M200 | Drive wheel assembly (pair) | M-200 | $340 | 7 | Yes |\n| MR-DRV-M300 | Drive wheel assembly (pair) | M-300 | $420 | 7 | Yes |\n| MR-DRV-M300XL | Drive wheel assembly (pair) | M-300XL | $420 | 7 | Yes |\n| MR-DRV-M500 | Drive wheel assembly (pair) | M-500 | $890 | 7 | Yes |\n| MR-DRV-S1 | Drive wheel assembly (pair) | S-1 | $150 | 7 | Yes |\n| MR-DRV-S1L | Drive wheel assembly (pair) | S-1L | $120 | 7 | Yes |\n| MR-DRV-C2 | Drive wheel assembly (pair) | C-2 | $240 | 7 | Yes |\n| MR-CAM-M200 | Depth camera module | M-200 | $310 | 12 | Yes |\n| MR-CAM-M300 | Depth camera module | M-300 | $310 | 12 | Yes |\n| MR-CAM-M300XL | Depth camera module | M-300XL | $310 | 12 | Yes |\n| MR-CAM-M500 | Depth camera module | M-500 | $355 | 12 | Yes |\n| MR-CAM-C2 | Depth camera module | C-2 | $290 | 12 | Yes |\n| MR-CHG-M100 | Dock charger, 480 W | M-100 | $410 | 21 | No |\n| MR-CHG-M100R | Dock charger, 520 W | M-100R | $410 | 21 | No |\n| MR-CHG-M200 | Dock charger, 760 W | M-200 | $495 | 21 | No |\n| MR-CHG-M300 | Dock charger, 1050 W | M-300 | $620 | 21 | No |\n| MR-CHG-M300XL | Dock charger, 1400 W | M-300XL | $760 | 21 | No |\n| MR-CHG-M500 | Dock charger, 2400 W | M-500 | $1,240 | 21 | No |\n| MR-CHG-S1 | Dock charger, 210 W | S-1 | $300 | 21 | No |\n| MR-CHG-S1L | Dock charger, 150 W | S-1L | $240 | 21 | No |",
+    "citation": "01_Meridian_Product_Catalog.pdf, p. 6",
+    "content_type": "table",
+    "document_kind": "product_catalog",
+    "section": "Appendix B — Spare Parts & Accessories Price List Continued over the",
+    "metadata": {
+      "table_index": 1,
+      "table_header": "Part number Description Fits SKU NA price (USD) Lead time\n(days) Field replaceable?",
+      "row_count": 40
+    }
+  },
+  {
+    "chunk_id": "01_Meridian_Product_Catalog:p7:text1",
+    "source": "01_Meridian_Product_Catalog.pdf",
+    "source_type": "pdf",
+    "page": 7,
+    "text": "MR-CHG-C2 Dock charger, 640 W C-2 $380 21 No\nMR-CTL-M100 MeridianOS control board M-100 $880 28 No\nMR-CTL-M100R MeridianOS control board M-100R $940 28 No\nMR-CTL-M200 MeridianOS control board M-200 $1,010 28 No\nMR-CTL-M300 MeridianOS control board M-300 $1,150 28 No\nMR-CTL-M300XL MeridianOS control board M-300XL $1,150 28 No\nMR-CTL-M500 MeridianOS control board M-500 $1,390 28 No\nMR-CTL-S1 MeridianOS control board S-1 $700 28 No\nMR-CTL-S1L MeridianOS control board S-1L $610 28 No\nMR-CTL-C2 MeridianOS control board C-2 $850 28 No\nBattery packs are not cross-compatible between the M-100 and M-100R despite the shared chassis: MR-BAT-M100 will physically seat in an\nM-100R but will not be recognised by the M-100R's control board. The M-300 and M-300XL share every part above except the battery pack and\ndock charger.\nMeridian Robotics — Internal / Confidential (FICTIONAL SAMPLE DATA) Page 7",
+    "citation": "01_Meridian_Product_Catalog.pdf, p. 7",
+    "content_type": "text",
+    "document_kind": "product_catalog",
+    "section": "MR-CHG-C2 Dock charger, 640 W C-2 $380 21 No MR-CTL-M100 MeridianOS control",
+    "metadata": {
+      "has_tables_on_page": true
+    }
+  },
+  {
+    "chunk_id": "01_Meridian_Product_Catalog:p7:table1",
+    "source": "01_Meridian_Product_Catalog.pdf",
+    "source_type": "pdf",
+    "page": 7,
+    "text": "MR-CHG-C2 Dock charger, 640 W C-2 $380 21 No MR-CTL-M100 MeridianOS control\nTable 1 on page 7\n| MR-CHG-C2 | Dock charger, 640 W | C-2 | $380 | 21 | No |\n| --- | --- | --- | --- | --- | --- |\n| MR-CTL-M100 | MeridianOS control board | M-100 | $880 | 28 | No |\n| MR-CTL-M100R | MeridianOS control board | M-100R | $940 | 28 | No |\n| MR-CTL-M200 | MeridianOS control board | M-200 | $1,010 | 28 | No |\n| MR-CTL-M300 | MeridianOS control board | M-300 | $1,150 | 28 | No |\n| MR-CTL-M300XL | MeridianOS control board | M-300XL | $1,150 | 28 | No |\n| MR-CTL-M500 | MeridianOS control board | M-500 | $1,390 | 28 | No |\n| MR-CTL-S1 | MeridianOS control board | S-1 | $700 | 28 | No |\n| MR-CTL-S1L | MeridianOS control board | S-1L | $610 | 28 | No |\n| MR-CTL-C2 | MeridianOS control board | C-2 | $850 | 28 | No |",
+    "citation": "01_Meridian_Product_Catalog.pdf, p. 7",
+    "content_type": "table",
+    "document_kind": "product_catalog",
+    "section": "MR-CHG-C2 Dock charger, 640 W C-2 $380 21 No MR-CTL-M100 MeridianOS control",
+    "metadata": {
+      "table_index": 1,
+      "table_header": "MR-CHG-C2 Dock charger, 640 W C-2 $380 21 No",
+      "row_count": 9
+    }
+  },
+  {
+    "chunk_id": "02_Meridian_FY2025_Financials:p1:text1",
+    "source": "02_Meridian_FY2025_Financials.pdf",
+    "source_type": "pdf",
+    "page": 1,
+    "text": "Meridian Robotics\nFY2025 Financial Summary (Fiscal Year ended 31 Dec 2025)\nUnaudited full-year results. All amounts in thousands of US dollars (USD 000s) unless stated. FY2024 comparatives are\nrestated to reflect the reclassification of Courier C-2 pre-order deposits out of revenue; figures therefore differ from the\nFY2024 summary as originally published. Illustrative sample data only.\n1. Quarterly Performance\nReported and constant-currency views are shown side by side. Constant currency restates non-USD revenue at FY2024\naverage rates.\nReported Constant currency\nQuarter Revenue (USD Revenue (USD Units Gross margin\nYoY % YoY %\n000s) 000s)\nQ1 FY2025 8,420 24.1% 8,310 22.5% 312 41%\nQ2 FY2025 9,860 31.8% 9,640 28.9% 371 43%\nQ3 FY2025 11,240 38.4% 10,930 34.6% 418 44%\nQ4 FY2025 13,900 46.2% 13,470 41.7% 506 46%\nFull Year FY2025 43,420 35.8% 42,350 32.5% 1,607 44%\nFull-year reported revenue was USD 43.42 million (FY2024 restated: USD 31.10 million). Q4 was the strongest quarter on record, driven by\nM-300 and M-300XL fleet orders. Gross margin is stated after warranty provision but before R&D.\n2. Revenue by Product Line\nFY2025 (USD FY2024 restated (USD\nProduct Units ASP (USD) Share FY2025\n000s) 000s)\nMeridian M-100 / M-100R 9,375 750 12,500 7,900 21.6%\nMeridian M-200 4,180 225 18,578 n/a 9.6%\nMeridian M-300 / M-300XL 18,675 750 24,900 13,850 43.0%\nMeridian M-500 8,700 150 58,000 6,300 20.0%\nScout S-1 / S-1 Lite 4,920 600 8,200 3,050 11.3%\nCourier C-2 (pre-order) 1,750 111 15,750 n/a 4.0%\nTotal 43,420 1,607 — 31,100 100%\nM-100 and M-100R are reported as a single line; the split was approximately 61% M-100 / 39% M-100R by units. M-300 and M-300XL are\nlikewise combined, split approximately 78% / 22%. Shares do not sum to 100% exactly due to rounding and an unallocated 'other' of USD 1.62m\n(spares and service). ASP is the blended average across regions and therefore does not match any single regional list price in the product\ncatalog.\nMeridian Robotics — Internal / Confidential (FICTIONAL SAMPLE DATA) Page 1",
+    "citation": "02_Meridian_FY2025_Financials.pdf, p. 1",
+    "content_type": "text",
+    "document_kind": "financials",
+    "section": "1. Quarterly Performance",
+    "metadata": {
+      "has_tables_on_page": true
+    }
+  },
+  {
+    "chunk_id": "02_Meridian_FY2025_Financials:p1:table1",
+    "source": "02_Meridian_FY2025_Financials.pdf",
+    "source_type": "pdf",
+    "page": 1,
+    "text": "1. Quarterly Performance\nTable 1 on page 1\n| Quarter | Reported |  | Constant currency |  | Units | Gross margin |\n| --- | --- | --- | --- | --- | --- | --- |\n|  | Revenue (USD 000s) | YoY % | Revenue (USD 000s) | YoY % |  |  |\n| Q1 FY2025 | 8,420 | 24.1% | 8,310 | 22.5% | 312 | 41% |\n| Q2 FY2025 | 9,860 | 31.8% | 9,640 | 28.9% | 371 | 43% |\n| Q3 FY2025 | 11,240 | 38.4% | 10,930 | 34.6% | 418 | 44% |\n| Q4 FY2025 | 13,900 | 46.2% | 13,470 | 41.7% | 506 | 46% |\n| Full Year FY2025 | 43,420 | 35.8% | 42,350 | 32.5% | 1,607 | 44% |",
+    "citation": "02_Meridian_FY2025_Financials.pdf, p. 1",
+    "content_type": "table",
+    "document_kind": "financials",
+    "section": "1. Quarterly Performance",
+    "metadata": {
+      "table_index": 1,
+      "table_header": "Quarter Reported  Constant currency  Units Gross margin",
+      "row_count": 6
+    }
+  },
+  {
+    "chunk_id": "02_Meridian_FY2025_Financials:p1:table2",
+    "source": "02_Meridian_FY2025_Financials.pdf",
+    "source_type": "pdf",
+    "page": 1,
+    "text": "1. Quarterly Performance\nTable 2 on page 1\n| Product | FY2025 (USD 000s) | Units | ASP (USD) | FY2024 restated (USD 000s) | Share FY2025 |\n| --- | --- | --- | --- | --- | --- |\n| Meridian M-100 / M-100R | 9,375 | 750 | 12,500 | 7,900 | 21.6% |\n| Meridian M-200 | 4,180 | 225 | 18,578 | n/a | 9.6% |\n| Meridian M-300 / M-300XL | 18,675 | 750 | 24,900 | 13,850 | 43.0% |\n| Meridian M-500 | 8,700 | 150 | 58,000 | 6,300 | 20.0% |\n| Scout S-1 / S-1 Lite | 4,920 | 600 | 8,200 | 3,050 | 11.3% |\n| Courier C-2 (pre-order) | 1,750 | 111 | 15,750 | n/a | 4.0% |\n| Total | 43,420 | 1,607 | — | 31,100 | 100% |",
+    "citation": "02_Meridian_FY2025_Financials.pdf, p. 1",
+    "content_type": "table",
+    "document_kind": "financials",
+    "section": "1. Quarterly Performance",
+    "metadata": {
+      "table_index": 2,
+      "table_header": "Product FY2025 (USD\n000s) Units ASP (USD) FY2024 restated (USD\n000s) Share FY2025",
+      "row_count": 7
+    }
+  },
+  {
+    "chunk_id": "02_Meridian_FY2025_Financials:p2:text1",
+    "source": "02_Meridian_FY2025_Financials.pdf",
+    "source_type": "pdf",
+    "page": 2,
+    "text": "3. Revenue by Region\nFY2024 restated (USD\nRegion FY2025 (USD 000s) Growth % Share FY2025 Accounts\n000s)\nNorth America 22,150 17,300 28.0% 51.0% 71\nEurope (EMEA) 12,980 8,640 50.2% 29.9% 41\nAsia-Pacific 6,420 3,910 64.2% 14.8% 23\nRest of World 1,870 1,250 49.6% 4.3% 7\nTotal 43,420 31,100 39.6% 100% 142\nRegional revenue here is booked to the ship-to region and will not tie exactly to the sales database, which records the salesperson's home\nregion.\n4. Operating Costs\nFY2024 restated (USD\nCost category FY2025 (USD 000s) % of revenue FY2025\n000s)\nCost of goods sold 24,315 18,350 56.0%\nResearch & development 7,200 5,900 16.6%\nSales & marketing 5,180 4,010 11.9%\nGeneral & administrative 3,640 2,980 8.4%\nTotal operating costs 40,335 31,240 92.9%\nOperating income for FY2025 was USD 3.085 million (revenue 43,420 less total operating costs 40,335, in USD 000s) — the company's first\nfull-year operating profit. On a constant-currency basis operating income was USD 2.41 million.\n5. Quarterly Revenue Detail by Product and Region\nSupporting detail for sections 1-3, continued over the following pages. Revenue is booked to the ship-to region. Rows\nwith zero revenue are omitted, so SKU blocks are not all the same length.\nUnlike section 2, this table breaks the M-100/M-100R, M-300/M-300XL, and S-1/S-1 Lite pairs out into separate SKU\nrows. A per-SKU figure here will therefore never match a combined product-line figure in section 2.\nFY2025 (USD\nSKU Region Q1 (USD 000s) Q2 (USD 000s) Q3 (USD 000s) Q4 (USD 000s)\n000s)\nM-100 North America 720 760 780 840 3,100\nEMEA 380 410 450 510 1,750\nAPAC 150 170 180 200 700\nRest of World 35 38 42 50 165\nM-100R North America 460 530 580 680 2,250\nEMEA 240 280 330 400 1,250\nAPAC 90 115 130 160 495\nRest of World 20 22 28 35 105\nM-200 North America 380 460 560 690 2,090\nEMEA 210 250 300 370 1,130\nAPAC 90 120 160 220 590\nRest of World 20 25 30 45 120\nM-300 North America 1,640 1,850 2,080 2,540 8,110\nEMEA 920 1,080 1,240 1,570 4,810\nAPAC 375 450 540 690 2,055\nRest of World 85 100 120 150 455\nM-300XL North America 460 530 610 770 2,370\nMeridian Robotics — Internal / Confidential (FICTIONAL SAMPLE DATA) Page 2",
+    "citation": "02_Meridian_FY2025_Financials.pdf, p. 2",
+    "content_type": "text",
+    "document_kind": "financials",
+    "section": "3. Revenue by Region",
+    "metadata": {
+      "has_tables_on_page": true
+    }
+  },
+  {
+    "chunk_id": "02_Meridian_FY2025_Financials:p2:table1",
+    "source": "02_Meridian_FY2025_Financials.pdf",
+    "source_type": "pdf",
+    "page": 2,
+    "text": "3. Revenue by Region\nTable 1 on page 2\n| Region | FY2025 (USD 000s) | FY2024 restated (USD 000s) | Growth % | Share FY2025 | Accounts |\n| --- | --- | --- | --- | --- | --- |\n| North America | 22,150 | 17,300 | 28.0% | 51.0% | 71 |\n| Europe (EMEA) | 12,980 | 8,640 | 50.2% | 29.9% | 41 |\n| Asia-Pacific | 6,420 | 3,910 | 64.2% | 14.8% | 23 |\n| Rest of World | 1,870 | 1,250 | 49.6% | 4.3% | 7 |\n| Total | 43,420 | 31,100 | 39.6% | 100% | 142 |",
+    "citation": "02_Meridian_FY2025_Financials.pdf, p. 2",
+    "content_type": "table",
+    "document_kind": "financials",
+    "section": "3. Revenue by Region",
+    "metadata": {
+      "table_index": 1,
+      "table_header": "Region FY2025 (USD 000s) FY2024 restated (USD\n000s) Growth % Share FY2025 Accounts",
+      "row_count": 5
+    }
+  },
+  {
+    "chunk_id": "02_Meridian_FY2025_Financials:p2:table2",
+    "source": "02_Meridian_FY2025_Financials.pdf",
+    "source_type": "pdf",
+    "page": 2,
+    "text": "3. Revenue by Region\nTable 2 on page 2\n| Cost category | FY2025 (USD 000s) | FY2024 restated (USD 000s) | % of revenue FY2025 |\n| --- | --- | --- | --- |\n| Cost of goods sold | 24,315 | 18,350 | 56.0% |\n| Research & development | 7,200 | 5,900 | 16.6% |\n| Sales & marketing | 5,180 | 4,010 | 11.9% |\n| General & administrative | 3,640 | 2,980 | 8.4% |\n| Total operating costs | 40,335 | 31,240 | 92.9% |",
+    "citation": "02_Meridian_FY2025_Financials.pdf, p. 2",
+    "content_type": "table",
+    "document_kind": "financials",
+    "section": "3. Revenue by Region",
+    "metadata": {
+      "table_index": 2,
+      "table_header": "Cost category FY2025 (USD 000s) FY2024 restated (USD\n000s) % of revenue FY2025",
+      "row_count": 5
+    }
+  },
+  {
+    "chunk_id": "02_Meridian_FY2025_Financials:p2:table3",
+    "source": "02_Meridian_FY2025_Financials.pdf",
+    "source_type": "pdf",
+    "page": 2,
+    "text": "3. Revenue by Region\nTable 3 on page 2\n| SKU | Region | Q1 (USD 000s) | Q2 (USD 000s) | Q3 (USD 000s) | Q4 (USD 000s) | FY2025 (USD 000s) |\n| --- | --- | --- | --- | --- | --- | --- |\n| M-100 | North America | 720 | 760 | 780 | 840 | 3,100 |\n|  | EMEA | 380 | 410 | 450 | 510 | 1,750 |\n|  | APAC | 150 | 170 | 180 | 200 | 700 |\n|  | Rest of World | 35 | 38 | 42 | 50 | 165 |\n| M-100R | North America | 460 | 530 | 580 | 680 | 2,250 |\n|  | EMEA | 240 | 280 | 330 | 400 | 1,250 |\n|  | APAC | 90 | 115 | 130 | 160 | 495 |\n|  | Rest of World | 20 | 22 | 28 | 35 | 105 |\n| M-200 | North America | 380 | 460 | 560 | 690 | 2,090 |\n|  | EMEA | 210 | 250 | 300 | 370 | 1,130 |\n|  | APAC | 90 | 120 | 160 | 220 | 590 |\n|  | Rest of World | 20 | 25 | 30 | 45 | 120 |\n| M-300 | North America | 1,640 | 1,850 | 2,080 | 2,540 | 8,110 |\n|  | EMEA | 920 | 1,080 | 1,240 | 1,570 | 4,810 |\n|  | APAC | 375 | 450 | 540 | 690 | 2,055 |\n|  | Rest of World | 85 | 100 | 120 | 150 | 455 |\n| M-300XL | North America | 460 | 530 | 610 | 770 | 2,370 |",
+    "citation": "02_Meridian_FY2025_Financials.pdf, p. 2",
+    "content_type": "table",
+    "document_kind": "financials",
+    "section": "3. Revenue by Region",
+    "metadata": {
+      "table_index": 3,
+      "table_header": "SKU Region Q1 (USD 000s) Q2 (USD 000s) Q3 (USD 000s) Q4 (USD 000s) FY2025 (USD\n000s)",
+      "row_count": 17
+    }
+  },
+  {
+    "chunk_id": "02_Meridian_FY2025_Financials:p3:text1",
+    "source": "02_Meridian_FY2025_Financials.pdf",
+    "source_type": "pdf",
+    "page": 3,
+    "text": "EMEA 260 310 370 480 1,420\nAPAC 105 130 160 210 605\nRest of World 25 30 35 45 135\nM-500 North America 1,050 1,180 1,320 1,610 5,160\nEMEA 480 560 660 830 2,530\nAPAC 180 220 270 340 1,010\nS-1 North America 400 460 530 640 2,030\nEMEA 200 230 275 340 1,045\nAPAC 85 100 125 160 470\nRest of World 20 23 27 35 105\nS-1L North America 120 140 160 200 620\nEMEA 60 70 80 100 310\nAPAC 25 30 35 45 135\nC-2 North America — 180 340 560 1,080\nEMEA — 90 180 300 570\nAPAC — — 50 130 180\nThe SKU is stated once per block and is blank on continuation rows — including where a block continues onto a new page, so the first row on a\npage may not name its SKU. Figures exclude the unallocated spares and service revenue of USD 1.62m and therefore do not sum to the section\n1 totals.\nMeridian Robotics — Internal / Confidential (FICTIONAL SAMPLE DATA) Page 3",
+    "citation": "02_Meridian_FY2025_Financials.pdf, p. 3",
+    "content_type": "text",
+    "document_kind": "financials",
+    "section": "EMEA 260 310 370 480 1,420 APAC 105 130 160 210 605",
+    "metadata": {
+      "has_tables_on_page": true
+    }
+  },
+  {
+    "chunk_id": "02_Meridian_FY2025_Financials:p3:table1",
+    "source": "02_Meridian_FY2025_Financials.pdf",
+    "source_type": "pdf",
+    "page": 3,
+    "text": "EMEA 260 310 370 480 1,420 APAC 105 130 160 210 605\nTable 1 on page 3\n|  | EMEA | 260 | 310 | 370 | 480 | 1,420 |\n| --- | --- | --- | --- | --- | --- | --- |\n|  | APAC | 105 | 130 | 160 | 210 | 605 |\n|  | Rest of World | 25 | 30 | 35 | 45 | 135 |\n| M-500 | North America | 1,050 | 1,180 | 1,320 | 1,610 | 5,160 |\n|  | EMEA | 480 | 560 | 660 | 830 | 2,530 |\n|  | APAC | 180 | 220 | 270 | 340 | 1,010 |\n| S-1 | North America | 400 | 460 | 530 | 640 | 2,030 |\n|  | EMEA | 200 | 230 | 275 | 340 | 1,045 |\n|  | APAC | 85 | 100 | 125 | 160 | 470 |\n|  | Rest of World | 20 | 23 | 27 | 35 | 105 |\n| S-1L | North America | 120 | 140 | 160 | 200 | 620 |\n|  | EMEA | 60 | 70 | 80 | 100 | 310 |\n|  | APAC | 25 | 30 | 35 | 45 | 135 |\n| C-2 | North America | — | 180 | 340 | 560 | 1,080 |\n|  | EMEA | — | 90 | 180 | 300 | 570 |\n|  | APAC | — | — | 50 | 130 | 180 |",
+    "citation": "02_Meridian_FY2025_Financials.pdf, p. 3",
+    "content_type": "table",
+    "document_kind": "financials",
+    "section": "EMEA 260 310 370 480 1,420 APAC 105 130 160 210 605",
+    "metadata": {
+      "table_index": 1,
+      "table_header": " EMEA 260 310 370 480 1,420",
+      "row_count": 15
+    }
+  },
+  {
+    "chunk_id": "02_Meridian_FY2025_Financials:p4:text1",
+    "source": "02_Meridian_FY2025_Financials.pdf",
+    "source_type": "pdf",
+    "page": 4,
+    "text": "6. Headcount and Key Metrics\nMetric FY2025 FY2024 Change\nTotal employees (year-end) 218 164 +54\nEngineering headcount 96 71 +25\nActive customer accounts 142 98 +44\nRobots deployed in field (cumulative) 4,310 2,703 +1,607\nAverage revenue per account (USD 000s) 305.8 317.3 -11.5\nAverage revenue per account fell despite revenue growth because account count grew faster than revenue. Management expects FY2026\ngrowth from Courier C-2 general availability and European sales expansion. No formal guidance is provided in this summary.\nMeridian Robotics — Internal / Confidential (FICTIONAL SAMPLE DATA) Page 4",
+    "citation": "02_Meridian_FY2025_Financials.pdf, p. 4",
+    "content_type": "text",
+    "document_kind": "financials",
+    "section": "6. Headcount and Key Metrics",
+    "metadata": {
+      "has_tables_on_page": true
+    }
+  },
+  {
+    "chunk_id": "02_Meridian_FY2025_Financials:p4:table1",
+    "source": "02_Meridian_FY2025_Financials.pdf",
+    "source_type": "pdf",
+    "page": 4,
+    "text": "6. Headcount and Key Metrics\nTable 1 on page 4\n| Metric | FY2025 | FY2024 | Change |\n| --- | --- | --- | --- |\n| Total employees (year-end) | 218 | 164 | +54 |\n| Engineering headcount | 96 | 71 | +25 |\n| Active customer accounts | 142 | 98 | +44 |\n| Robots deployed in field (cumulative) | 4,310 | 2,703 | +1,607 |\n| Average revenue per account (USD 000s) | 305.8 | 317.3 | -11.5 |",
+    "citation": "02_Meridian_FY2025_Financials.pdf, p. 4",
+    "content_type": "table",
+    "document_kind": "financials",
+    "section": "6. Headcount and Key Metrics",
+    "metadata": {
+      "table_index": 1,
+      "table_header": "Metric FY2025 FY2024 Change",
+      "row_count": 5
+    }
+  },
+  {
+    "chunk_id": "03_Meridian_Employee_Handbook:p1:text1",
+    "source": "03_Meridian_Employee_Handbook.pdf",
+    "source_type": "pdf",
+    "page": 1,
+    "text": "Meridian Robotics\nEmployee Handbook — 2025\nThis handbook summarises core people policies. It applies to all full-time employees unless a written contract states\notherwise. Several policies vary by the employee's region of employment — always read the row for your own\nregion. Sample content for evaluation only.\n1. Working Hours & Remote Work\nStandard working hours are 40 hours per week. Core collaboration hours, during which all employees are expected to be\nreachable, are 10:00 to 16:00 local time. Outside core hours, employees may set their own schedule in agreement with\ntheir manager.\nMeridian operates a hybrid remote-work policy. The default entitlement is three (3) remote days per week, but the cap\ndiffers by region and by role family; see the table below. Fully remote arrangements are available for roles designated\nremote-eligible and require approval from both the reporting manager and the People team. Remote employees must be\nreachable during core hours.\nRegion of Remote days/week Remote days/week — Remote days/week — Fully remote\nemployment — Engineering Hardware & Ops Go-to-market eligible?\nNorth America 3 1 3 Yes (role-dependent)\nEMEA 3 2 4 Yes (role-dependent)\nAPAC 2 1 2 No\nRest of World 3 1 3 Case by case\nHardware testing sessions, quarterly all-hands, and any session explicitly marked on-site are on-site regardless of the table above. Travel to the\nprimary office for mandatory on-site days is reimbursed for fully remote employees.\n2. Paid Time Off (PTO)\nPTO accrues with length of service and is granted at the start of each calendar year, prorated for mid-year joiners.\nEntitlement differs by region — the statutory minimum in EMEA exceeds the North America schedule.\nNA — PTO NA — carryover EMEA — PTO EMEA — APAC — PTO APAC —\nLength of service\n(days) (days) (days) carryover (days) (days) carryover (days)\nLess than 1 year 18 5 24 8 15 3\n1 to 3 years 22 5 26 8 18 3\n3 to 5 years 25 8 28 10 21 5\n5 to 10 years 28 10 31 12 24 5\nMore than 10 years 32 12 34 15 28 8\nUnused PTO above the carryover limit is forfeited at year-end. PTO is separate from sick leave: 10 paid days per year in NA and APAC, and\nstatutory entitlement in EMEA (minimum 10). Public holidays are additional and follow the local office calendar.\nMeridian Robotics — Internal / Confidential (FICTIONAL SAMPLE DATA) Page 1",
+    "citation": "03_Meridian_Employee_Handbook.pdf, p. 1",
+    "content_type": "text",
+    "document_kind": "employee_handbook",
+    "section": "1. Working Hours & Remote Work",
+    "metadata": {
+      "has_tables_on_page": true
+    }
+  },
+  {
+    "chunk_id": "03_Meridian_Employee_Handbook:p1:table1",
+    "source": "03_Meridian_Employee_Handbook.pdf",
+    "source_type": "pdf",
+    "page": 1,
+    "text": "1. Working Hours & Remote Work\nTable 1 on page 1\n| Region of employment | Remote days/week — Engineering | Remote days/week — Hardware & Ops | Remote days/week — Go-to-market | Fully remote eligible? |\n| --- | --- | --- | --- | --- |\n| North America | 3 | 1 | 3 | Yes (role-dependent) |\n| EMEA | 3 | 2 | 4 | Yes (role-dependent) |\n| APAC | 2 | 1 | 2 | No |\n| Rest of World | 3 | 1 | 3 | Case by case |",
+    "citation": "03_Meridian_Employee_Handbook.pdf, p. 1",
+    "content_type": "table",
+    "document_kind": "employee_handbook",
+    "section": "1. Working Hours & Remote Work",
+    "metadata": {
+      "table_index": 1,
+      "table_header": "Region of\nemployment Remote days/week\n— Engineering Remote days/week —\nHardware & Ops Remote days/week —\nGo-to-market Fully remote\neligible?",
+      "row_count": 4
+    }
+  },
+  {
+    "chunk_id": "03_Meridian_Employee_Handbook:p1:table2",
+    "source": "03_Meridian_Employee_Handbook.pdf",
+    "source_type": "pdf",
+    "page": 1,
+    "text": "1. Working Hours & Remote Work\nTable 2 on page 1\n| Length of service | NA — PTO (days) | NA — carryover (days) | EMEA — PTO (days) | EMEA — carryover (days) | APAC — PTO (days) | APAC — carryover (days) |\n| --- | --- | --- | --- | --- | --- | --- |\n| Less than 1 year | 18 | 5 | 24 | 8 | 15 | 3 |\n| 1 to 3 years | 22 | 5 | 26 | 8 | 18 | 3 |\n| 3 to 5 years | 25 | 8 | 28 | 10 | 21 | 5 |\n| 5 to 10 years | 28 | 10 | 31 | 12 | 24 | 5 |\n| More than 10 years | 32 | 12 | 34 | 15 | 28 | 8 |",
+    "citation": "03_Meridian_Employee_Handbook.pdf, p. 1",
+    "content_type": "table",
+    "document_kind": "employee_handbook",
+    "section": "1. Working Hours & Remote Work",
+    "metadata": {
+      "table_index": 2,
+      "table_header": "Length of service NA — PTO\n(days) NA — carryover\n(days) EMEA — PTO\n(days) EMEA —\ncarryover (days) APAC — PTO\n(days) APAC —\ncarryover (days)",
+      "row_count": 5
+    }
+  },
+  {
+    "chunk_id": "03_Meridian_Employee_Handbook:p2:text1",
+    "source": "03_Meridian_Employee_Handbook.pdf",
+    "source_type": "pdf",
+    "page": 2,
+    "text": "3. Parental Leave\nMeridian provides 16 weeks of fully paid primary caregiver leave and 8 weeks of fully paid secondary caregiver leave, in\nevery region. Where local statutory entitlement exceeds this, the statutory entitlement applies. Leave may be taken\ncontinuously or split into two blocks within the first 12 months following birth or adoption. At least 8 weeks' written notice\nis required where practicable.\n4. Expense & Travel Policy\nReasonable business expenses may be incurred without pre-approval up to the limits below. Limits are set by city tier of\nthe destination, not the employee's home region. Amounts above the limit need written manager approval in advance.\nClaims must be submitted within 30 days with an itemised receipt.\nExpense category Tier 1 city (USD) Tier 2 city (USD) Tier 3 / other (USD)\nMeals (per day, travel) $95 $75 $60\nHotel (per night) $290 $220 $165\nGround transport (per trip) $75 $60 $45\nClient entertainment (per event) $400 $300 $220\nSoftware / tools (per month) $50 — all tiers\nTier 1 cities: New York, San Francisco, London, Zurich, Tokyo, Singapore. Tier 2: all other cities with a Meridian office. Tier 3: everywhere else.\nAirfare must be economy for flights under six hours; premium economy is permitted at six hours or longer with manager approval. Business class\nrequires VP approval and is limited to flights over eleven hours.\n5. Equipment & Home Office Stipend\nAll employees receive a one-time home office setup stipend of $800 on joining, plus an annual $250 wellness allowance.\nCompany laptops are refreshed every three years. Remote-eligible employees may claim up to $40 per month toward\nhome internet. The stipend is $950 in Tier 1 cities.\n6. Performance Reviews\nFormal performance reviews occur twice per year, in June and December, assessing delivery, collaboration, and growth\nagainst role expectations. Compensation adjustments are considered annually in the December cycle only.\n7. Code of Conduct\nMeridian expects all employees to act with integrity, treat colleagues and customers with respect, and protect confidential\ninformation. Harassment or discrimination of any kind is prohibited. Concerns may be raised confidentially with the\nPeople team or through the anonymous reporting line.\nMeridian Robotics — Internal / Confidential (FICTIONAL SAMPLE DATA) Page 2",
+    "citation": "03_Meridian_Employee_Handbook.pdf, p. 2",
+    "content_type": "text",
+    "document_kind": "employee_handbook",
+    "section": "3. Parental Leave",
+    "metadata": {
+      "has_tables_on_page": true
+    }
+  },
+  {
+    "chunk_id": "03_Meridian_Employee_Handbook:p2:table1",
+    "source": "03_Meridian_Employee_Handbook.pdf",
+    "source_type": "pdf",
+    "page": 2,
+    "text": "3. Parental Leave\nTable 1 on page 2\n| Expense category | Tier 1 city (USD) | Tier 2 city (USD) | Tier 3 / other (USD) |\n| --- | --- | --- | --- |\n| Meals (per day, travel) | $95 | $75 | $60 |\n| Hotel (per night) | $290 | $220 | $165 |\n| Ground transport (per trip) | $75 | $60 | $45 |\n| Client entertainment (per event) | $400 | $300 | $220 |\n| Software / tools (per month) | $50 — all tiers |  |  |",
+    "citation": "03_Meridian_Employee_Handbook.pdf, p. 2",
+    "content_type": "table",
+    "document_kind": "employee_handbook",
+    "section": "3. Parental Leave",
+    "metadata": {
+      "table_index": 1,
+      "table_header": "Expense category Tier 1 city (USD) Tier 2 city (USD) Tier 3 / other (USD)",
+      "row_count": 5
+    }
+  },
+  {
+    "chunk_id": "03_Meridian_Employee_Handbook:p3:text1",
+    "source": "03_Meridian_Employee_Handbook.pdf",
+    "source_type": "pdf",
+    "page": 3,
+    "text": "Appendix — City Tier Classification for Expense Limits\nThe expense limits in section 4 are set by the tier of the destination city. This table is continued over the following pages.\nCities not listed default to Tier 3. The tier is reviewed each January and does not change mid-year.\nHotel cap Meal cap\nCity Country Tier Meridian office?\n(USD/night) (USD/day)\nNew York United States Tier 1 Yes $290 $95\nSan Francisco United States Tier 1 Yes $290 $95\nLondon United Kingdom Tier 1 Yes $290 $95\nZurich Switzerland Tier 1 No $290 $95\nTokyo Japan Tier 1 Yes $290 $95\nSingapore Singapore Tier 1 Yes $290 $95\nBoston United States Tier 2 Yes $220 $75\nChicago United States Tier 2 Yes $220 $75\nAustin United States Tier 2 Yes $220 $75\nSeattle United States Tier 2 No $220 $75\nDenver United States Tier 2 No $220 $75\nAtlanta United States Tier 2 No $220 $75\nToronto Canada Tier 2 Yes $220 $75\nVancouver Canada Tier 2 No $220 $75\nMontreal Canada Tier 3 No $165 $60\nMexico City Mexico Tier 3 No $165 $60\nDublin Ireland Tier 2 Yes $220 $75\nAmsterdam Netherlands Tier 2 Yes $220 $75\nBerlin Germany Tier 2 Yes $220 $75\nMunich Germany Tier 2 No $220 $75\nFrankfurt Germany Tier 2 No $220 $75\nParis France Tier 2 Yes $220 $75\nMadrid Spain Tier 2 No $220 $75\nBarcelona Spain Tier 3 No $165 $60\nMilan Italy Tier 2 No $220 $75\nRome Italy Tier 3 No $165 $60\nStockholm Sweden Tier 2 No $220 $75\nCopenhagen Denmark Tier 2 No $220 $75\nOslo Norway Tier 2 No $220 $75\nHelsinki Finland Tier 3 No $165 $60\nWarsaw Poland Tier 3 Yes $165 $60\nPrague Czechia Tier 3 No $165 $60\nLisbon Portugal Tier 3 No $165 $60\nDubai UAE Tier 2 Yes $220 $75\nTel Aviv Israel Tier 2 No $220 $75\nSydney Australia Tier 2 Yes $220 $75\nMelbourne Australia Tier 2 No $220 $75\nAuckland New Zealand Tier 3 No $165 $60\nSeoul South Korea Tier 2 Yes $220 $75\nOsaka Japan Tier 2 No $220 $75\nMeridian Robotics — Internal / Confidential (FICTIONAL SAMPLE DATA) Page 3",
+    "citation": "03_Meridian_Employee_Handbook.pdf, p. 3",
+    "content_type": "text",
+    "document_kind": "employee_handbook",
+    "section": "Appendix — City Tier Classification for Expense Limits The expense limits in",
+    "metadata": {
+      "has_tables_on_page": true
+    }
+  },
+  {
+    "chunk_id": "03_Meridian_Employee_Handbook:p3:table1",
+    "source": "03_Meridian_Employee_Handbook.pdf",
+    "source_type": "pdf",
+    "page": 3,
+    "text": "Appendix — City Tier Classification for Expense Limits The expense limits in\nTable 1 on page 3\n| City | Country | Tier | Meridian office? | Hotel cap (USD/night) | Meal cap (USD/day) |\n| --- | --- | --- | --- | --- | --- |\n| New York | United States | Tier 1 | Yes | $290 | $95 |\n| San Francisco | United States | Tier 1 | Yes | $290 | $95 |\n| London | United Kingdom | Tier 1 | Yes | $290 | $95 |\n| Zurich | Switzerland | Tier 1 | No | $290 | $95 |\n| Tokyo | Japan | Tier 1 | Yes | $290 | $95 |\n| Singapore | Singapore | Tier 1 | Yes | $290 | $95 |\n| Boston | United States | Tier 2 | Yes | $220 | $75 |\n| Chicago | United States | Tier 2 | Yes | $220 | $75 |\n| Austin | United States | Tier 2 | Yes | $220 | $75 |\n| Seattle | United States | Tier 2 | No | $220 | $75 |\n| Denver | United States | Tier 2 | No | $220 | $75 |\n| Atlanta | United States | Tier 2 | No | $220 | $75 |\n| Toronto | Canada | Tier 2 | Yes | $220 | $75 |\n| Vancouver | Canada | Tier 2 | No | $220 | $75 |\n| Montreal | Canada | Tier 3 | No | $165 | $60 |\n| Mexico City | Mexico | Tier 3 | No | $165 | $60 |\n| Dublin | Ireland | Tier 2 | Yes | $220 | $75 |\n| Amsterdam | Netherlands | Tier 2 | Yes | $220 | $75 |\n| Berlin | Germany | Tier 2 | Yes | $220 | $75 |\n| Munich | Germany | Tier 2 | No | $220 | $75 |\n| Frankfurt | Germany | Tier 2 | No | $220 | $75 |\n| Paris | France | Tier 2 | Yes | $220 | $75 |\n| Madrid | Spain | Tier 2 | No | $220 | $75 |\n| Barcelona | Spain | Tier 3 | No | $165 | $60 |\n| Milan | Italy | Tier 2 | No | $220 | $75 |\n| Rome | Italy | Tier 3 | No | $165 | $60 |\n| Stockholm | Sweden | Tier 2 | No | $220 | $75 |\n| Copenhagen | Denmark | Tier 2 | No | $220 | $75 |\n| Oslo | Norway | Tier 2 | No | $220 | $75 |\n| Helsinki | Finland | Tier 3 | No | $165 | $60 |\n| Warsaw | Poland | Tier 3 | Yes | $165 | $60 |\n| Prague | Czechia | Tier 3 | No | $165 | $60 |\n| Lisbon | Portugal | Tier 3 | No | $165 | $60 |\n| Dubai | UAE | Tier 2 | Yes | $220 | $75 |\n| Tel Aviv | Israel | Tier 2 | No | $220 | $75 |\n| Sydney | Australia | Tier 2 | Yes | $220 | $75 |\n| Melbourne | Australia | Tier 2 | No | $220 | $75 |\n| Auckland | New Zealand | Tier 3 | No | $165 | $60 |\n| Seoul | South Korea | Tier 2 | Yes | $220 | $75 |\n| Osaka | Japan | Tier 2 | No | $220 | $75 |",
+    "citation": "03_Meridian_Employee_Handbook.pdf, p. 3",
+    "content_type": "table",
+    "document_kind": "employee_handbook",
+    "section": "Appendix — City Tier Classification for Expense Limits The expense limits in",
+    "metadata": {
+      "table_index": 1,
+      "table_header": "City Country Tier Meridian office? Hotel cap\n(USD/night) Meal cap\n(USD/day)",
+      "row_count": 40
+    }
+  },
+  {
+    "chunk_id": "03_Meridian_Employee_Handbook:p4:text1",
+    "source": "03_Meridian_Employee_Handbook.pdf",
+    "source_type": "pdf",
+    "page": 4,
+    "text": "Taipei Taiwan Tier 3 No $165 $60\nHong Kong Hong Kong SAR Tier 2 No $220 $75\nShanghai China Tier 2 Yes $220 $75\nShenzhen China Tier 3 Yes $165 $60\nBengaluru India Tier 3 Yes $165 $60\nMumbai India Tier 3 No $165 $60\nPune India Tier 3 No $165 $60\nKuala Lumpur Malaysia Tier 3 No $165 $60\nJakarta Indonesia Tier 3 No $165 $60\nManila Philippines Tier 3 No $165 $60\nBangkok Thailand Tier 3 No $165 $60\nHo Chi Minh City Vietnam Tier 3 No $165 $60\nSao Paulo Brazil Tier 3 No $165 $60\nSantiago Chile Tier 3 No $165 $60\nJohannesburg South Africa Tier 3 No $165 $60\nNairobi Kenya Tier 3 No $165 $60\nNote that a Meridian office does not imply a higher tier: Shenzhen, Warsaw, Bengaluru, and Pune all host offices and are Tier 3. Conversely\nZurich has no office and is Tier 1. The hotel and meal caps repeated here are the same limits as section 4 and are shown per city for convenience\nonly; section 4 governs in the event of a discrepancy.\nMeridian Robotics — Internal / Confidential (FICTIONAL SAMPLE DATA) Page 4",
+    "citation": "03_Meridian_Employee_Handbook.pdf, p. 4",
+    "content_type": "text",
+    "document_kind": "employee_handbook",
+    "section": "Taipei Taiwan Tier 3 No $165 $60 Hong Kong Hong Kong SAR",
+    "metadata": {
+      "has_tables_on_page": true
+    }
+  },
+  {
+    "chunk_id": "03_Meridian_Employee_Handbook:p4:table1",
+    "source": "03_Meridian_Employee_Handbook.pdf",
+    "source_type": "pdf",
+    "page": 4,
+    "text": "Taipei Taiwan Tier 3 No $165 $60 Hong Kong Hong Kong SAR\nTable 1 on page 4\n| Taipei | Taiwan | Tier 3 | No | $165 | $60 |\n| --- | --- | --- | --- | --- | --- |\n| Hong Kong | Hong Kong SAR | Tier 2 | No | $220 | $75 |\n| Shanghai | China | Tier 2 | Yes | $220 | $75 |\n| Shenzhen | China | Tier 3 | Yes | $165 | $60 |\n| Bengaluru | India | Tier 3 | Yes | $165 | $60 |\n| Mumbai | India | Tier 3 | No | $165 | $60 |\n| Pune | India | Tier 3 | No | $165 | $60 |\n| Kuala Lumpur | Malaysia | Tier 3 | No | $165 | $60 |\n| Jakarta | Indonesia | Tier 3 | No | $165 | $60 |\n| Manila | Philippines | Tier 3 | No | $165 | $60 |\n| Bangkok | Thailand | Tier 3 | No | $165 | $60 |\n| Ho Chi Minh City | Vietnam | Tier 3 | No | $165 | $60 |\n| Sao Paulo | Brazil | Tier 3 | No | $165 | $60 |\n| Santiago | Chile | Tier 3 | No | $165 | $60 |\n| Johannesburg | South Africa | Tier 3 | No | $165 | $60 |\n| Nairobi | Kenya | Tier 3 | No | $165 | $60 |",
+    "citation": "03_Meridian_Employee_Handbook.pdf, p. 4",
+    "content_type": "table",
+    "document_kind": "employee_handbook",
+    "section": "Taipei Taiwan Tier 3 No $165 $60 Hong Kong Hong Kong SAR",
+    "metadata": {
+      "table_index": 1,
+      "table_header": "Taipei Taiwan Tier 3 No $165 $60",
+      "row_count": 15
+    }
+  },
+  {
+    "chunk_id": "04_Meridian_Support_Warranty:p1:text1",
+    "source": "04_Meridian_Support_Warranty.pdf",
+    "source_type": "pdf",
+    "page": 1,
+    "text": "Meridian Robotics\nSupport & Warranty Guide — 2025\nThis guide explains support tiers, warranty terms, and answers common customer questions. Support pricing and\nwarranty length vary by model class and region; read the row that matches the unit. Sample content for evaluation\nonly.\n1. Support Tiers\nAnnual price — NA Annual price — Annual price —\nTier Response time Coverage hours\n(USD) EMEA (USD) APAC (USD)\nStandard Next business day 9x5 Included Included Included\nPriority 4 business hours 12x5 $4,800 $5,200 $4,400\nEnterprise 1 hour 24x7 $14,500 $15,900 $13,200\n24x7 + named\nEnterprise Plus 30 minutes $26,000 $28,400 $23,800\nengineer\nAll new units include 12 months of Standard support. Paid tiers are billed annually per customer fleet, not per unit, and are prorated if added\nmid-contract. Enterprise Plus requires a minimum fleet of 25 units.\n2. Warranty Terms by Component and SKU\nWarranty length depends on both the component and the specific SKU — not the model family. The M-300 and M-300XL\ndiffer, as do the M-100 and M-100R. Continued over the following pages. Read the row matching the exact SKU on the\nunit's serial plate.\nExtended\nComponent SKU Standard warranty Extended warranty Notes\navailable?\nChassis & drivetrain M-100 12 months 24 months Yes\nChassis & drivetrain M-100R 12 months 24 months Yes\nChassis & drivetrain M-200 12 months 36 months Yes\nChassis & drivetrain M-300 12 months 36 months Yes\nChassis & drivetrain M-300XL 12 months 36 months Yes\nChassis & drivetrain M-500 12 months 36 months Yes\nScanner chassis is not\nChassis & drivetrain S-1 12 months — No\nextendable\nScanner chassis is not\nChassis & drivetrain S-1L 12 months — No\nextendable\nChassis & drivetrain C-2 12 months 24 months Yes\n12 months / 1,500 24 months / 3,000\nBattery pack M-100 Yes\ncycles cycles\n12 months / 1,800 24 months / 3,600\nBattery pack M-100R Yes Higher cycle life than M-100\ncycles cycles\n12 months / 1,500 24 months / 3,000\nBattery pack M-200 Yes\ncycles cycles\n12 months / 1,500 24 months / 3,000\nBattery pack M-300 Yes\ncycles cycles\n12 months / 1,200 24 months / 2,400 Larger pack, fewer rated\nBattery pack M-300XL Yes\ncycles cycles cycles\n12 months / 1,000 24 months / 2,000\nBattery pack M-500 Yes\ncycles cycles\n12 months / 2,000 24 months / 4,000\nBattery pack S-1 Yes\ncycles cycles\nMeridian Robotics — Internal / Confidential (FICTIONAL SAMPLE DATA) Page 1",
+    "citation": "04_Meridian_Support_Warranty.pdf, p. 1",
+    "content_type": "text",
+    "document_kind": "support_warranty",
+    "section": "1. Support Tiers",
+    "metadata": {
+      "has_tables_on_page": true
+    }
+  },
+  {
+    "chunk_id": "04_Meridian_Support_Warranty:p1:table1",
+    "source": "04_Meridian_Support_Warranty.pdf",
+    "source_type": "pdf",
+    "page": 1,
+    "text": "1. Support Tiers\nTable 1 on page 1\n| Tier | Response time | Coverage hours | Annual price — NA (USD) | Annual price — EMEA (USD) | Annual price — APAC (USD) |\n| --- | --- | --- | --- | --- | --- |\n| Standard | Next business day | 9x5 | Included | Included | Included |\n| Priority | 4 business hours | 12x5 | $4,800 | $5,200 | $4,400 |\n| Enterprise | 1 hour | 24x7 | $14,500 | $15,900 | $13,200 |\n| Enterprise Plus | 30 minutes | 24x7 + named engineer | $26,000 | $28,400 | $23,800 |",
+    "citation": "04_Meridian_Support_Warranty.pdf, p. 1",
+    "content_type": "table",
+    "document_kind": "support_warranty",
+    "section": "1. Support Tiers",
+    "metadata": {
+      "table_index": 1,
+      "table_header": "Tier Response time Coverage hours Annual price — NA\n(USD) Annual price —\nEMEA (USD) Annual price —\nAPAC (USD)",
+      "row_count": 4
+    }
+  },
+  {
+    "chunk_id": "04_Meridian_Support_Warranty:p1:table2",
+    "source": "04_Meridian_Support_Warranty.pdf",
+    "source_type": "pdf",
+    "page": 1,
+    "text": "1. Support Tiers\nTable 2 on page 1\n| Component | SKU | Standard warranty | Extended warranty | Extended available? | Notes |\n| --- | --- | --- | --- | --- | --- |\n| Chassis & drivetrain | M-100 | 12 months | 24 months | Yes |  |\n| Chassis & drivetrain | M-100R | 12 months | 24 months | Yes |  |\n| Chassis & drivetrain | M-200 | 12 months | 36 months | Yes |  |\n| Chassis & drivetrain | M-300 | 12 months | 36 months | Yes |  |\n| Chassis & drivetrain | M-300XL | 12 months | 36 months | Yes |  |\n| Chassis & drivetrain | M-500 | 12 months | 36 months | Yes |  |\n| Chassis & drivetrain | S-1 | 12 months | — | No | Scanner chassis is not extendable |\n| Chassis & drivetrain | S-1L | 12 months | — | No | Scanner chassis is not extendable |\n| Chassis & drivetrain | C-2 | 12 months | 24 months | Yes |  |\n| Battery pack | M-100 | 12 months / 1,500 cycles | 24 months / 3,000 cycles | Yes |  |\n| Battery pack | M-100R | 12 months / 1,800 cycles | 24 months / 3,600 cycles | Yes | Higher cycle life than M-100 |\n| Battery pack | M-200 | 12 months / 1,500 cycles | 24 months / 3,000 cycles | Yes |  |\n| Battery pack | M-300 | 12 months / 1,500 cycles | 24 months / 3,000 cycles | Yes |  |\n| Battery pack | M-300XL | 12 months / 1,200 cycles | 24 months / 2,400 cycles | Yes | Larger pack, fewer rated cycles |\n| Battery pack | M-500 | 12 months / 1,000 cycles | 24 months / 2,000 cycles | Yes |  |\n| Battery pack | S-1 | 12 months / 2,000 cycles | 24 months / 4,000 cycles | Yes |  |",
+    "citation": "04_Meridian_Support_Warranty.pdf, p. 1",
+    "content_type": "table",
+    "document_kind": "support_warranty",
+    "section": "1. Support Tiers",
+    "metadata": {
+      "table_index": 2,
+      "table_header": "Component SKU Standard warranty Extended warranty Extended\navailable? Notes",
+      "row_count": 16
+    }
+  },
+  {
+    "chunk_id": "04_Meridian_Support_Warranty:p2:text1",
+    "source": "04_Meridian_Support_Warranty.pdf",
+    "source_type": "pdf",
+    "page": 2,
+    "text": "12 months / 2,000 24 months / 4,000\nBattery pack S-1L Yes\ncycles cycles\n12 months / 1,400 24 months / 2,800\nBattery pack C-2 Yes\ncycles cycles\nSensors (LiDAR) M-100 12 months 24 months Yes\nSensors (LiDAR) M-100R 12 months 24 months Yes\nSensors (LiDAR) M-200 12 months 24 months Yes\nSensors (LiDAR) M-300 12 months 24 months Yes\nSensors (LiDAR) M-300XL 12 months 24 months Yes\nSensors (LiDAR) M-500 12 months 24 months Yes\nSensors (LiDAR) S-1 12 months — No\nSensors (LiDAR) S-1L 12 months — No\nSensors (LiDAR) C-2 12 months 24 months Yes\nSensors (depth camera) M-100 n/a n/a n/a No depth camera fitted\nSensors (depth camera) M-100R n/a n/a n/a No depth camera fitted\nSensors (depth camera) M-200 12 months 24 months Yes\nSensors (depth camera) M-300 12 months 24 months Yes\nSensors (depth camera) M-300XL 12 months 24 months Yes\nSensors (depth camera) M-500 12 months 24 months Yes\nSensors (depth camera) S-1 n/a n/a n/a No depth camera fitted\nSensors (depth camera) S-1L n/a n/a n/a No depth camera fitted\nSensors (depth camera) C-2 12 months 24 months Yes\nMeridianOS updates M-100 24 months 48 months Yes\nMeridianOS updates M-100R 24 months 48 months Yes\nMeridianOS updates M-200 24 months 48 months Yes\nMeridianOS updates M-300 24 months 48 months Yes\nMeridianOS updates M-300XL 24 months 48 months Yes\nMeridianOS updates M-500 24 months 48 months Yes\nMeridianOS updates S-1 24 months 48 months Yes\nMeridianOS updates S-1L 24 months 48 months Yes\nMeridianOS updates C-2 24 months 48 months Yes\nThe Extended Warranty is priced as a percentage of the unit's regional list price (see the Product Catalog): 9% for M-300/M-300XL and M-500,\n11% for M-200, and 7% for M-100/M-100R. It must be purchased within 90 days of delivery. The M-300XL's cycle counts are lower than the\nM-300's because of its larger cell pack.\nMeridian Robotics — Internal / Confidential (FICTIONAL SAMPLE DATA) Page 2",
+    "citation": "04_Meridian_Support_Warranty.pdf, p. 2",
+    "content_type": "text",
+    "document_kind": "support_warranty",
+    "section": "12 months / 2,000 24 months / 4,000 Battery pack S-1L Yes",
+    "metadata": {
+      "has_tables_on_page": true
+    }
+  },
+  {
+    "chunk_id": "04_Meridian_Support_Warranty:p2:table1",
+    "source": "04_Meridian_Support_Warranty.pdf",
+    "source_type": "pdf",
+    "page": 2,
+    "text": "12 months / 2,000 24 months / 4,000 Battery pack S-1L Yes\nTable 1 on page 2\n| Battery pack | S-1L | 12 months / 2,000 cycles | 24 months / 4,000 cycles | Yes |  |\n| --- | --- | --- | --- | --- | --- |\n| Battery pack | C-2 | 12 months / 1,400 cycles | 24 months / 2,800 cycles | Yes |  |\n| Sensors (LiDAR) | M-100 | 12 months | 24 months | Yes |  |\n| Sensors (LiDAR) | M-100R | 12 months | 24 months | Yes |  |\n| Sensors (LiDAR) | M-200 | 12 months | 24 months | Yes |  |\n| Sensors (LiDAR) | M-300 | 12 months | 24 months | Yes |  |\n| Sensors (LiDAR) | M-300XL | 12 months | 24 months | Yes |  |\n| Sensors (LiDAR) | M-500 | 12 months | 24 months | Yes |  |\n| Sensors (LiDAR) | S-1 | 12 months | — | No |  |\n| Sensors (LiDAR) | S-1L | 12 months | — | No |  |\n| Sensors (LiDAR) | C-2 | 12 months | 24 months | Yes |  |\n| Sensors (depth camera) | M-100 | n/a | n/a | n/a | No depth camera fitted |\n| Sensors (depth camera) | M-100R | n/a | n/a | n/a | No depth camera fitted |\n| Sensors (depth camera) | M-200 | 12 months | 24 months | Yes |  |\n| Sensors (depth camera) | M-300 | 12 months | 24 months | Yes |  |\n| Sensors (depth camera) | M-300XL | 12 months | 24 months | Yes |  |\n| Sensors (depth camera) | M-500 | 12 months | 24 months | Yes |  |\n| Sensors (depth camera) | S-1 | n/a | n/a | n/a | No depth camera fitted |\n| Sensors (depth camera) | S-1L | n/a | n/a | n/a | No depth camera fitted |\n| Sensors (depth camera) | C-2 | 12 months | 24 months | Yes |  |\n| MeridianOS updates | M-100 | 24 months | 48 months | Yes |  |\n| MeridianOS updates | M-100R | 24 months | 48 months | Yes |  |\n| MeridianOS updates | M-200 | 24 months | 48 months | Yes |  |\n| MeridianOS updates | M-300 | 24 months | 48 months | Yes |  |\n| MeridianOS updates | M-300XL | 24 months | 48 months | Yes |  |\n| MeridianOS updates | M-500 | 24 months | 48 months | Yes |  |\n| MeridianOS updates | S-1 | 24 months | 48 months | Yes |  |\n| MeridianOS updates | S-1L | 24 months | 48 months | Yes |  |\n| MeridianOS updates | C-2 | 24 months | 48 months | Yes |  |",
+    "citation": "04_Meridian_Support_Warranty.pdf, p. 2",
+    "content_type": "table",
+    "document_kind": "support_warranty",
+    "section": "12 months / 2,000 24 months / 4,000 Battery pack S-1L Yes",
+    "metadata": {
+      "table_index": 1,
+      "table_header": "Battery pack S-1L 12 months / 2,000\ncycles 24 months / 4,000\ncycles Yes ",
+      "row_count": 28
+    }
+  },
+  {
+    "chunk_id": "04_Meridian_Support_Warranty:p3:text1",
+    "source": "04_Meridian_Support_Warranty.pdf",
+    "source_type": "pdf",
+    "page": 3,
+    "text": "3. On-Site Service and Repair Rates\nItem Standard tier Priority tier Enterprise / Plus\nOn-site visit (within covered region) $450 / visit $450 / visit Included\nOn-site visit (outside covered region) $1,100 / visit $900 / visit $600 / visit\nOut-of-warranty diagnostic fee $150 flat $150 flat Waived\nLoaner unit while under repair Not available $95 / day Included (up to 5 units)\n4. Frequently Asked Questions\nQ: How do I place a warranty claim?\nA: Submit a claim through the Meridian support portal with the robot's serial number and a description of the fault.\nStandard-tier claims are acknowledged the next business day.\nQ: What is covered under the standard battery warranty?\nA: 12 months or the cycle count for your exact SKU in section 2, whichever comes first. The count is per SKU, not per\nfamily: M-100, M-200 and M-300 are 1,500 cycles; the M-100R is 1,800; the M-300XL is 1,200; the M-500 is 1,000; the\nC-2 is 1,400; and the S-1 and S-1 Lite are 2,000. Capacity degradation below 70% of rated value within the period is\ncovered.\nQ: What is covered under the extended battery warranty?\nA: 24 months or double your SKU's standard cycle count, whichever comes first. The extended battery warranty does not\ncover degradation caused by charging above 45 C.\nQ: How much does the extended warranty cost?\nA: It is a percentage of the unit's regional list price — 9% for M-300/M-300XL and M-500, 11% for M-200, 7% for\nM-100/M-100R. Because list price varies by region, so does the extended warranty price for the same model.\nQ: Can I upgrade my support tier mid-contract?\nA: Yes. Paid tiers can be added at any time and are prorated for the remainder of the annual billing period. Downgrades\ntake effect at the next renewal only.\nQ: How often does MeridianOS receive updates?\nA: Quarterly feature updates and monthly security patches. Software support runs 24 months under standard warranty\nand 48 months under extended.\nQ: What happens if a robot is damaged outside warranty?\nA: Out-of-warranty repairs are billed at a flat $150 diagnostic fee plus parts and labour, waived for Enterprise tiers. A\nrepair quote is provided before any work begins.\nQ: Do you offer on-site service?\nA: Included with Enterprise and Enterprise Plus. Standard and Priority customers can request visits at the rates in section\n3; rates differ inside and outside covered regions.\nMeridian Robotics — Internal / Confidential (FICTIONAL SAMPLE DATA) Page 3",
+    "citation": "04_Meridian_Support_Warranty.pdf, p. 3",
+    "content_type": "text",
+    "document_kind": "support_warranty",
+    "section": "3. On-Site Service and Repair Rates",
+    "metadata": {
+      "has_tables_on_page": true
+    }
+  },
+  {
+    "chunk_id": "04_Meridian_Support_Warranty:p3:table1",
+    "source": "04_Meridian_Support_Warranty.pdf",
+    "source_type": "pdf",
+    "page": 3,
+    "text": "3. On-Site Service and Repair Rates\nTable 1 on page 3\n| Item | Standard tier | Priority tier | Enterprise / Plus |\n| --- | --- | --- | --- |\n| On-site visit (within covered region) | $450 / visit | $450 / visit | Included |\n| On-site visit (outside covered region) | $1,100 / visit | $900 / visit | $600 / visit |\n| Out-of-warranty diagnostic fee | $150 flat | $150 flat | Waived |\n| Loaner unit while under repair | Not available | $95 / day | Included (up to 5 units) |",
+    "citation": "04_Meridian_Support_Warranty.pdf, p. 3",
+    "content_type": "table",
+    "document_kind": "support_warranty",
+    "section": "3. On-Site Service and Repair Rates",
+    "metadata": {
+      "table_index": 1,
+      "table_header": "Item Standard tier Priority tier Enterprise / Plus",
+      "row_count": 4
+    }
+  }
+]

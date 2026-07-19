@@ -1,0 +1,218 @@
+[
+  {
+    "chunk_id": "01_Meridian_Product_Catalog:p1:table1",
+    "source": "01_Meridian_Product_Catalog.pdf",
+    "page": 1,
+    "citation": "01_Meridian_Product_Catalog.pdf, p. 1",
+    "table_index": 1,
+    "table_header": "SKU Model Category Payload\n(kg) Top speed\n(m/s) NA list (USD) Status",
+    "row_count": 9
+  },
+  {
+    "chunk_id": "01_Meridian_Product_Catalog:p1:table2",
+    "source": "01_Meridian_Product_Catalog.pdf",
+    "page": 1,
+    "citation": "01_Meridian_Product_Catalog.pdf, p. 1",
+    "table_index": 2,
+    "table_header": "SKU Payload\n(kg) Top speed\n(m/s) Battery\n(Wh) Battery life\n(h) Recharge\n0-100% (min) Turning\nradius (m) Op. temp\n(C) Unladen\nweight (kg)",
+    "row_count": 9
+  },
+  {
+    "chunk_id": "01_Meridian_Product_Catalog:p2:table1",
+    "source": "01_Meridian_Product_Catalog.pdf",
+    "page": 2,
+    "citation": "01_Meridian_Product_Catalog.pdf, p. 2",
+    "table_index": 1,
+    "table_header": "SKU North America (USD) EMEA (USD) APAC (USD) Rest of World (USD)",
+    "row_count": 9
+  },
+  {
+    "chunk_id": "01_Meridian_Product_Catalog:p3:table1",
+    "source": "01_Meridian_Product_Catalog.pdf",
+    "page": 3,
+    "citation": "01_Meridian_Product_Catalog.pdf, p. 3",
+    "table_index": 1,
+    "table_header": "Specification M-100 M-100R Delta",
+    "row_count": 6
+  },
+  {
+    "chunk_id": "01_Meridian_Product_Catalog:p4:table1",
+    "source": "01_Meridian_Product_Catalog.pdf",
+    "page": 4,
+    "citation": "01_Meridian_Product_Catalog.pdf, p. 4",
+    "table_index": 1,
+    "table_header": "Specification M-300 M-300XL Delta",
+    "row_count": 6
+  },
+  {
+    "chunk_id": "01_Meridian_Product_Catalog:p5:table1",
+    "source": "01_Meridian_Product_Catalog.pdf",
+    "page": 5,
+    "citation": "01_Meridian_Product_Catalog.pdf, p. 5",
+    "table_index": 1,
+    "table_header": "SKU (2024) Payload (kg) Battery (Wh) Battery life (h) Recharge 0-100%\n(min) 2024 NA list (USD)",
+    "row_count": 4
+  },
+  {
+    "chunk_id": "01_Meridian_Product_Catalog:p6:table1",
+    "source": "01_Meridian_Product_Catalog.pdf",
+    "page": 6,
+    "citation": "01_Meridian_Product_Catalog.pdf, p. 6",
+    "table_index": 1,
+    "table_header": "Part number Description Fits SKU NA price (USD) Lead time\n(days) Field replaceable?",
+    "row_count": 40
+  },
+  {
+    "chunk_id": "01_Meridian_Product_Catalog:p7:table1",
+    "source": "01_Meridian_Product_Catalog.pdf",
+    "page": 7,
+    "citation": "01_Meridian_Product_Catalog.pdf, p. 7",
+    "table_index": 1,
+    "table_header": "MR-CHG-C2 Dock charger, 640 W C-2 $380 21 No",
+    "row_count": 9
+  },
+  {
+    "chunk_id": "02_Meridian_FY2025_Financials:p1:table1",
+    "source": "02_Meridian_FY2025_Financials.pdf",
+    "page": 1,
+    "citation": "02_Meridian_FY2025_Financials.pdf, p. 1",
+    "table_index": 1,
+    "table_header": "Quarter Reported  Constant currency  Units Gross margin",
+    "row_count": 6
+  },
+  {
+    "chunk_id": "02_Meridian_FY2025_Financials:p1:table2",
+    "source": "02_Meridian_FY2025_Financials.pdf",
+    "page": 1,
+    "citation": "02_Meridian_FY2025_Financials.pdf, p. 1",
+    "table_index": 2,
+    "table_header": "Product FY2025 (USD\n000s) Units ASP (USD) FY2024 restated (USD\n000s) Share FY2025",
+    "row_count": 7
+  },
+  {
+    "chunk_id": "02_Meridian_FY2025_Financials:p2:table1",
+    "source": "02_Meridian_FY2025_Financials.pdf",
+    "page": 2,
+    "citation": "02_Meridian_FY2025_Financials.pdf, p. 2",
+    "table_index": 1,
+    "table_header": "Region FY2025 (USD 000s) FY2024 restated (USD\n000s) Growth % Share FY2025 Accounts",
+    "row_count": 5
+  },
+  {
+    "chunk_id": "02_Meridian_FY2025_Financials:p2:table2",
+    "source": "02_Meridian_FY2025_Financials.pdf",
+    "page": 2,
+    "citation": "02_Meridian_FY2025_Financials.pdf, p. 2",
+    "table_index": 2,
+    "table_header": "Cost category FY2025 (USD 000s) FY2024 restated (USD\n000s) % of revenue FY2025",
+    "row_count": 5
+  },
+  {
+    "chunk_id": "02_Meridian_FY2025_Financials:p2:table3",
+    "source": "02_Meridian_FY2025_Financials.pdf",
+    "page": 2,
+    "citation": "02_Meridian_FY2025_Financials.pdf, p. 2",
+    "table_index": 3,
+    "table_header": "SKU Region Q1 (USD 000s) Q2 (USD 000s) Q3 (USD 000s) Q4 (USD 000s) FY2025 (USD\n000s)",
+    "row_count": 17
+  },
+  {
+    "chunk_id": "02_Meridian_FY2025_Financials:p3:table1",
+    "source": "02_Meridian_FY2025_Financials.pdf",
+    "page": 3,
+    "citation": "02_Meridian_FY2025_Financials.pdf, p. 3",
+    "table_index": 1,
+    "table_header": " EMEA 260 310 370 480 1,420",
+    "row_count": 15
+  },
+  {
+    "chunk_id": "02_Meridian_FY2025_Financials:p4:table1",
+    "source": "02_Meridian_FY2025_Financials.pdf",
+    "page": 4,
+    "citation": "02_Meridian_FY2025_Financials.pdf, p. 4",
+    "table_index": 1,
+    "table_header": "Metric FY2025 FY2024 Change",
+    "row_count": 5
+  },
+  {
+    "chunk_id": "03_Meridian_Employee_Handbook:p1:table1",
+    "source": "03_Meridian_Employee_Handbook.pdf",
+    "page": 1,
+    "citation": "03_Meridian_Employee_Handbook.pdf, p. 1",
+    "table_index": 1,
+    "table_header": "Region of\nemployment Remote days/week\n— Engineering Remote days/week —\nHardware & Ops Remote days/week —\nGo-to-market Fully remote\neligible?",
+    "row_count": 4
+  },
+  {
+    "chunk_id": "03_Meridian_Employee_Handbook:p1:table2",
+    "source": "03_Meridian_Employee_Handbook.pdf",
+    "page": 1,
+    "citation": "03_Meridian_Employee_Handbook.pdf, p. 1",
+    "table_index": 2,
+    "table_header": "Length of service NA — PTO\n(days) NA — carryover\n(days) EMEA — PTO\n(days) EMEA —\ncarryover (days) APAC — PTO\n(days) APAC —\ncarryover (days)",
+    "row_count": 5
+  },
+  {
+    "chunk_id": "03_Meridian_Employee_Handbook:p2:table1",
+    "source": "03_Meridian_Employee_Handbook.pdf",
+    "page": 2,
+    "citation": "03_Meridian_Employee_Handbook.pdf, p. 2",
+    "table_index": 1,
+    "table_header": "Expense category Tier 1 city (USD) Tier 2 city (USD) Tier 3 / other (USD)",
+    "row_count": 5
+  },
+  {
+    "chunk_id": "03_Meridian_Employee_Handbook:p3:table1",
+    "source": "03_Meridian_Employee_Handbook.pdf",
+    "page": 3,
+    "citation": "03_Meridian_Employee_Handbook.pdf, p. 3",
+    "table_index": 1,
+    "table_header": "City Country Tier Meridian office? Hotel cap\n(USD/night) Meal cap\n(USD/day)",
+    "row_count": 40
+  },
+  {
+    "chunk_id": "03_Meridian_Employee_Handbook:p4:table1",
+    "source": "03_Meridian_Employee_Handbook.pdf",
+    "page": 4,
+    "citation": "03_Meridian_Employee_Handbook.pdf, p. 4",
+    "table_index": 1,
+    "table_header": "Taipei Taiwan Tier 3 No $165 $60",
+    "row_count": 15
+  },
+  {
+    "chunk_id": "04_Meridian_Support_Warranty:p1:table1",
+    "source": "04_Meridian_Support_Warranty.pdf",
+    "page": 1,
+    "citation": "04_Meridian_Support_Warranty.pdf, p. 1",
+    "table_index": 1,
+    "table_header": "Tier Response time Coverage hours Annual price — NA\n(USD) Annual price —\nEMEA (USD) Annual price —\nAPAC (USD)",
+    "row_count": 4
+  },
+  {
+    "chunk_id": "04_Meridian_Support_Warranty:p1:table2",
+    "source": "04_Meridian_Support_Warranty.pdf",
+    "page": 1,
+    "citation": "04_Meridian_Support_Warranty.pdf, p. 1",
+    "table_index": 2,
+    "table_header": "Component SKU Standard warranty Extended warranty Extended\navailable? Notes",
+    "row_count": 16
+  },
+  {
+    "chunk_id": "04_Meridian_Support_Warranty:p2:table1",
+    "source": "04_Meridian_Support_Warranty.pdf",
+    "page": 2,
+    "citation": "04_Meridian_Support_Warranty.pdf, p. 2",
+    "table_index": 1,
+    "table_header": "Battery pack S-1L 12 months / 2,000\ncycles 24 months / 4,000\ncycles Yes ",
+    "row_count": 28
+  },
+  {
+    "chunk_id": "04_Meridian_Support_Warranty:p3:table1",
+    "source": "04_Meridian_Support_Warranty.pdf",
+    "page": 3,
+    "citation": "04_Meridian_Support_Warranty.pdf, p. 3",
+    "table_index": 1,
+    "table_header": "Item Standard tier Priority tier Enterprise / Plus",
+    "row_count": 4
+  }
+]

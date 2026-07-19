@@ -1,0 +1,2 @@
+[console_scripts]
+meridian-research = meridian_research.cli:main
