@@ -109,15 +109,6 @@ python scripts/run_regression.py
 python -m unittest discover -s tests
 ```
 
-Before pushing to a remote branch:
-
-```bash
-python scripts/prepush_check.py
-git status --short
-```
-
-Commit `.env.example`, not `.env`. The real `.env` file is intentionally ignored because it contains personal API keys.
-
 ## Corpus
 
 The provided assignment data is pinned under `data/corpus/`:
@@ -309,21 +300,3 @@ python -m meridian_research --transcript transcripts/04_kb_insufficient_web_live
 python -m meridian_research --transcript transcripts/05_broad_decomposable_brief_live.md "Give me a short brief on Meridian's product range, its FY2025 financial health, and its warranty terms."
 ```
 
-## Design Tradeoffs
-
-- Dependency-light vector store: easy to inspect and run, but a production 10k+ corpus should move vectors and metadata into a durable retrieval backend.
-- Page/table chunks: good citations and table integrity for this corpus, but larger PDFs may need richer layout parsing and section hierarchy.
-- Prompt-mediated tool calling: simple and transparent, but production systems should add stronger structured-output validation and retry policies.
-- Web tool scope: exchange rates are implemented because the example needs them. A general web search connector would be the next extension.
-- Offline demo path: useful for reproducibility in restricted environments, but not a substitute for the required real LLM mode.
-
-## Next Production Steps
-
-The code now has hooks for scale, but the next production upgrades would be:
-
-- durable vector DB and document store instead of local NumPy/JSON files
-- background ingestion jobs with checksums and incremental re-indexing
-- better table structure extraction with cell coordinates
-- retrieval benchmarks over a larger labeled question set
-- async HTTP client for high-concurrency LLM/tool workloads
-- authorization and data-access policies per corpus
